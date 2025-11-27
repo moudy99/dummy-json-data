@@ -1,0 +1,339 @@
+{
+  
+    "certificates": {
+      "groups": [
+        {
+          "items": [
+            {
+              "certificates": {
+                "batch_numbers": [
+                  "2..32",
+                  "2....33",
+                  "2.....34"
+                ],
+                "manufacturing_dates": [
+                  "1....2",
+                  "1.....2",
+                  "12.....22"
+                ],
+                "expiry_dates": [
+                  "12/2024",
+                  "12/2024",
+                  "12/2024"
+                ],
+                "item": [
+                  "Description",
+                  "Av.......ass",
+                  "Disin........°C",
+                  "Res.......ng",
+                  "Ma........on",
+                  "Id.........ne",
+                  "As........ne",
+                  "D.....st",
+                  "Te.........e",
+                  "To........)",
+                  "To........)",
+                  "S........)"
+                ],
+                "specifications": [
+                  "......e.",
+                  "Av........",
+                  "N......s",
+                  "N.......p",
+                  "M........s",
+                  "T.......m",
+                  "N..........es",
+                  "A...........4.",
+                  "N......g",
+                  "N......g",
+                  "A......s."
+                ],
+                "certificate_1_results": [
+                  "C...m",
+                  "8......m",
+                  "1:4.........",
+                  "5.3.......rm",
+                  "3.7.........m",
+                  "C........m",
+                  "1.......%",
+                  "M.......%",
+                  "C.....m",
+                  "<......",
+                  "<......0",
+                  "A....t"
+                ],
+                "certificate_2_results": [
+                  "C.....m",
+                  "89........m",
+                  "1.....n",
+                  "5.....p",
+                  "5......3",
+                  "Co.....m",
+                  "10....7 %",
+                  "M.....%",
+                  "C........m",
+                  "<........0",
+                  "<........0",
+                  "A.......t"
+                ],
+                "certificate_3_results": [
+                  "Conform",
+                  "9.....g",
+                  "1......n",
+                  "5.....p",
+                  "3.66",
+                  "C......m",
+                  "9.....6 %",
+                  "M.......%",
+                  "C......m",
+                  "<.......0",
+                  "<.....0",
+                  "A.......t"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "registeration": {
+      "groups": [
+        {
+          "items": [
+            {
+              "method_of_analysis": {
+                "batch_numbers": [
+                  "2..32",
+                  "2....33",
+                  "2.....34"
+                ],
+                "manufacturing_dates": [
+                  "1....2",
+                  "1.....2",
+                  "12.....22"
+                ],
+                "expiry_dates": [
+                  "12/2024",
+                  "12/2024",
+                  "12/2024"
+                ],
+                "item": [
+                  "Description",
+                  "Av.......ass",
+                  "Disin........°C",
+                  "Res.......ng"
+                ],
+                "certificate_1_results": [
+                  "C...m",
+                  "8......m",
+                  "1:4........."
+                ],
+                "certificate_2_results": [
+                  "C.....m",
+                  "89........m",
+                  "1.....n"
+                ],
+                "certificate_3_results": [
+                  "Conform",
+                  "9.....g",
+                  "1......n"
+                ]
+              }
+            },
+            {
+              "specifications": {
+                "standard": "ISO 9001",
+                "tolerance": "±0.5",
+                "units": "mg/mL",
+                "temperature_conditions": [
+                  "20°C",
+                  "25°C",
+                  "30°C"
+                ],
+                "pressure_conditions": [
+                  "1 atm",
+                  "0.95 atm"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "validationGroup": {
+      "groups": [
+        {
+          "group_name": "Assay method",
+          "items": [
+            {
+              "accuracy": [
+                {
+                  "test_id": "A1",
+                  "value": 0.98,
+                  "unit": "%"
+                },
+                {
+                  "test_id": "A2",
+                  "value": 0.97,
+                  "unit": "%"
+                }
+              ]
+            },
+            {
+              "precision": [
+                {
+                  "test_id": "P1",
+                  "value": 0.95,
+                  "unit": "%"
+                },
+                {
+                  "test_id": "P2",
+                  "value": 0.96,
+                  "unit": "%"
+                }
+              ]
+            },
+            {
+              "robustness": [
+                {
+                  "test_id": "R1",
+                  "value": 0.92,
+                  "unit": "%"
+                },
+                {
+                  "test_id": "R2",
+                  "value": 0.91,
+                  "unit": "%"
+                }
+              ]
+            },
+            {
+              "system_suitability": [
+                {
+                  "check": "parameter_1",
+                  "status": "pass"
+                },
+                {
+                  "check": "parameter_2",
+                  "status": "pass"
+                }
+              ]
+            },
+            {
+              "linearity": [
+                {
+                  "range": "0-100",
+                  "r_squared": 0.999
+                },
+                {
+                  "range": "0-200",
+                  "r_squared": 0.998
+                }
+              ]
+            },
+            {
+              "range": [
+                {
+                  "min": 0,
+                  "max": 100,
+                  "unit": "mg/mL"
+                },
+                {
+                  "min": 0,
+                  "max": 200,
+                  "unit": "mg/mL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "group_name": "Related method",
+          "items": [
+            {
+              "accuracy": [
+                {
+                  "test_id": "A3",
+                  "value": 0.97,
+                  "unit": "%"
+                },
+                {
+                  "test_id": "A4",
+                  "value": 0.96,
+                  "unit": "%"
+                }
+              ]
+            },
+            {
+              "precision": [
+                {
+                  "test_id": "P3",
+                  "value": 0.94,
+                  "unit": "%"
+                },
+                {
+                  "test_id": "P4",
+                  "value": 0.95,
+                  "unit": "%"
+                }
+              ]
+            },
+            {
+              "robustness": [
+                {
+                  "test_id": "R3",
+                  "value": 0.90,
+                  "unit": "%"
+                },
+                {
+                  "test_id": "R4",
+                  "value": 0.91,
+                  "unit": "%"
+                }
+              ]
+            },
+            {
+              "system_suitability": [
+                {
+                  "check": "parameter_3",
+                  "status": "pass"
+                },
+                {
+                  "check": "parameter_4",
+                  "status": "fail"
+                }
+              ]
+            },
+            {
+              "linearity": [
+                {
+                  "range": "0-150",
+                  "r_squared": 0.997
+                },
+                {
+                  "range": "0-250",
+                  "r_squared": 0.996
+                }
+              ]
+            },
+            {
+              "range": [
+                {
+                  "min": 0,
+                  "max": 150,
+                  "unit": "mg/mL"
+                },
+                {
+                  "min": 0,
+                  "max": 250,
+                  "unit": "mg/mL"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  
+ 
+}

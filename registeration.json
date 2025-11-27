@@ -1,0 +1,71 @@
+{
+  
+  
+    "registeration": {
+      "groups": [
+        {
+          "items": [
+            {
+              "method_of_analysis": {
+                "batch_numbers": [
+                  "2..32",
+                  "2....33",
+                  "2.....34"
+                ],
+                "manufacturing_dates": [
+                  "1....2",
+                  "1.....2",
+                  "12.....22"
+                ],
+                "expiry_dates": [
+                  "12/2024",
+                  "12/2024",
+                  "12/2024"
+                ],
+                "item": [
+                  "Description",
+                  "Av.......ass",
+                  "Disin........°C",
+                  "Res.......ng"
+                ],
+                "certificate_1_results": [
+                  "C...m",
+                  "8......m",
+                  "1:4........."
+                ],
+                "certificate_2_results": [
+                  "C.....m",
+                  "89........m",
+                  "1.....n"
+                ],
+                "certificate_3_results": [
+                  "Conform",
+                  "9.....g",
+                  "1......n"
+                ]
+              }
+            },
+            {
+              "specifications": {
+                "standard": "ISO 9001",
+                "tolerance": "±0.5",
+                "units": "mg/mL",
+                "temperature_conditions": [
+                  "20°C",
+                  "25°C",
+                  "30°C"
+                ],
+                "pressure_conditions": [
+                  "1 atm",
+                  "0.95 atm"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+
+  
+ 
+}
